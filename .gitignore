@@ -1,0 +1,5 @@
+*.img
+*.img.orig
+*.img.zst
+*.log
+*.done
